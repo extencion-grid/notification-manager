@@ -1,0 +1,11 @@
+{
+  "name": "notification-manager",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Filtra notificaciones web por dominio, keyword y horario, con modo enfoque y resumen diario.",
+  "scripts": {
+    "lint": "eslint src",
+    "build": "node ../tools/check-project.mjs ."
+  }
+}

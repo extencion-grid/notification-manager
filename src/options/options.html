@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="options.css" />
+    <title>Notification Manager — Opciones</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Notification Manager — Opciones</h1>
+      <button id="btn-guardar" class="btn primario">Guardar reglas</button>
+    </header>
+
+    <main>
+      <section class="panel">
+        <h2>Reglas por dominio</h2>
+        <div id="lista-reglas" class="lista-reglas"></div>
+        <button id="btn-agregar" class="btn secundario">+ Añadir regla</button>
+        <p class="nota">
+          Las reglas «Bloquear» ocultan notificaciones del dominio durante el horario indicado.
+          Las reglas «Permitir» siempre dejan pasar notificaciones. Las keywords urgentes
+          siempre se muestran.
+        </p>
+      </section>
+
+      <section class="panel">
+        <h2>Estadísticas (7 días)</h2>
+        <div id="stats" class="stats"></div>
+      </section>
+    </main>
+
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

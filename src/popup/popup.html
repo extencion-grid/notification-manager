@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>Notification Manager</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Notification Manager</h1>
+    </header>
+
+    <div id="estado" class="estado">—</div>
+
+    <section class="acciones">
+      <h2>Modo Enfoque</h2>
+      <div class="filas">
+        <button id="btn-enfoque-25" class="btn">25 min</button>
+        <button id="btn-enfoque-60" class="btn">60 min</button>
+        <button id="btn-enfoque-120" class="btn">120 min</button>
+      </div>
+      <button id="btn-cancelar" class="btn secundario">Reanudar (modo normal)</button>
+      <button id="btn-pausar-avisos" class="btn secundario">Pausar avisos 1 hora</button>
+    </section>
+
+    <section class="resumen">
+      <h2>Resumen de hoy</h2>
+      <div id="lista-resumen"></div>
+    </section>
+
+    <footer>
+      <a href="#" id="btn-opciones">Opciones</a>
+    </footer>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

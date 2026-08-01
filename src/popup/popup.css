@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 320px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  background: #0f1115;
+  color: #e6e8ec;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-bottom: 1px solid #23262e;
+}
+
+.topbar h1 {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.estado {
+  margin: 12px 16px 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #171a21;
+  color: #9aa3b2;
+}
+
+.acciones,
+.resumen {
+  padding: 14px 16px;
+  border-bottom: 1px solid #23262e;
+}
+
+h2 {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #7d8798;
+  margin-bottom: 10px;
+}
+
+.filas {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.btn {
+  flex: 1;
+  padding: 9px 10px;
+  border: none;
+  border-radius: 8px;
+  background: #5a3ec8;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #6d52df;
+}
+
+.btn.secundario {
+  flex: 1;
+  background: #23262e;
+  margin-top: 8px;
+}
+
+.btn.secundario:hover {
+  background: #2e323d;
+}
+
+#lista-resumen {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.item-resumen {
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #171a21;
+  font-size: 13px;
+}
+
+.item-resumen .dominio {
+  color: #ff8f6b;
+}
+
+.item-resumen .hora {
+  color: #7d8798;
+  float: right;
+}
+
+.vacio {
+  color: #7d8798;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  padding: 12px 16px;
+}
+
+footer a {
+  color: #5a3ec8;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
